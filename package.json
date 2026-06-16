@@ -1,0 +1,26 @@
+{
+  "name": "remotion-logo",
+  "version": "1.0.0",
+  "description": "3D metallic logo animation with glitch effect",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render LogoComp out/logo.mov --codec=prores --prores-profile=4444 --pixel-format=yuva444p10le",
+    "render": "npx remotion render LogoComp out/logo.mov --codec=prores --prores-profile=4444 --pixel-format=yuva444p10le"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.109.2",
+    "@react-three/fiber": "^8.17.8",
+    "@react-three/postprocessing": "^2.16.2",
+    "@remotion/three": "^4.0.237",
+    "postprocessing": "^6.36.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "^4.0.237",
+    "three": "^0.168.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/three": "^0.168.0",
+    "typescript": "^5.4.5"
+  }
+}
