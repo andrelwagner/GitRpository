@@ -14,7 +14,7 @@ dados_etiquetas = {
 
 # Criação e escrita do arquivo CSV
 with open('etiquetas_apartamentos.csv', 'w', newline='', encoding='utf-8') as arquivo_csv:
-    escritor = csv.writer(arquivo_csv)
+    escritor = csv.writer(arquivo_csv, delimiter=',')
 
     # Cabeçalho da coluna
     escritor.writerow(['Apto'])
